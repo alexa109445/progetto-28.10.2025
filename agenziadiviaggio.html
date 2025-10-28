@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenzia Viaggi DreamAway</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="#home">
+        🌍 DreamAway
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#saldi">Saldi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#welcome">Welcome Summer</a></li>
+          <li class="nav-item"><a class="nav-link" href="#lastminute">Last Minute</a></li>
+          <li class="nav-item"><a class="nav-link" href="#recensioni">Recensioni</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INTRO -->
+  <section id="home" class="container my-5">
+    <div class="p-5 bg-secondary bg-opacity-10 rounded text-center">
+      <h1 class="fw-bold">DreamAway Travel</h1>
+      <h5 class="text-muted fst-italic">"Il mondo è tuo, scoprilo con noi"</h5>
+      <p class="fst-italic mt-3">
+        Viaggia verso le mete dei tuoi sogni con offerte esclusive, esperienze uniche e assistenza personalizzata.
+      </p>
+      <button class="btn btn-info text-white fw-bold mt-3">Prenota ora</button>
+    </div>
+  </section>
+
+  <!-- SEZIONE SALDI -->
+  <section id="saldi" class="container my-5">
+    <div class="d-flex justify-content-between align-items-center">
+      <h2>Saldi</h2>
+      <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="collapse" data-bs-target="#saldiContent">Mostra/Nascondi</button>
+    </div>
+
+    <div class="collapse show" id="saldiContent">
+      <div class="row g-3 mt-3">
+        <!-- Card -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card border-info border-2">
+            <img src="https://picsum.photos/300/200?1" class="card-img-top" alt="destinazione">
+            <div class="card-body text-center">
+              <h5 class="card-title">Parigi</h5>
+              <p class="card-text">La città dell’amore ti aspetta.</p>
+              <button class="btn btn-info text-white">Scopri</button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card border-info border-2">
+            <img src="https://picsum.photos/300/200?2" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Londra</h5>
+              <p class="card-text">Vivi la magia della City.</p>
+              <button class="btn btn-info text-white">Scopri</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 d-md-block d-none">
+          <div class="card border-info border-2">
+            <img src="https://picsum.photos/300/200?3" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">New York</h5>
+              <p class="card-text">La metropoli che non dorme mai.</p>
+              <button class="btn btn-info text-white">Scopri</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 d-none d-lg-block">
+          <div class="card border-info border-2">
+            <img src="https://picsum.photos/300/200?4" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Tokyo</h5>
+              <p class="card-text">Futuro e tradizione si incontrano.</p>
+              <button class="btn btn-info text-white">Scopri</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEZIONE WELCOME SUMMER -->
+  <section id="welcome" class="container my-5">
+    <div class="d-flex justify-content-between align-items-center">
+      <h2>Welcome Summer</h2>
+      <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="collapse" data-bs-target="#summerContent">Mostra/Nascondi</button>
+    </div>
+
+    <div class="collapse show" id="summerContent">
+      <div class="row g-3 mt-3">
+        <!-- 6 card -->
+        <div class="col-6 col-md-6 col-lg-4 col-xl-2">
+          <div class="card shadow-lg position-relative summer-card">
+            <img src="https://picsum.photos/300/200?10" class="card-img-top rounded-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Maldives</h5>
+              <button class="btn btn-info text-white">Dettagli</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-6 col-lg-4 col-xl-2">
+          <div class="card shadow-lg position-relative summer-card">
+            <img src="https://picsum.photos/300/200?11" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Bali</h5>
+              <button class="btn btn-info text-white">Dettagli</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-6 col-lg-4 col-xl-2">
+          <div class="card shadow-lg position-relative summer-card">
+            <img src="https://picsum.photos/300/200?12" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Sardegna</h5>
+              <button class="btn btn-info text-white">Dettagli</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-6 col-lg-4 col-xl-2">
+          <div class="card shadow-lg position-relative summer-card">
+            <img src="https://picsum.photos/300/200?13" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Ibiza</h5>
+              <button class="btn btn-info text-white">Dettagli</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-6 col-lg-4 col-xl-2">
+          <div class="card shadow-lg position-relative summer-card">
+            <img src="https://picsum.photos/300/200?14" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Creta</h5>
+              <button class="btn btn-info text-white">Dettagli</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-6 col-lg-4 col-xl-2">
+          <div class="card shadow-lg position-relative summer-card">
+            <img src="https://picsum.photos/300/200?15" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Canarie</h5>
+              <button class="btn btn-info text-white">Dettagli</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERTA DEL GIORNO -->
+  <section id="offerta" class="container my-5 d-none d-md-block">
+    <div class="d-flex justify-content-between align-items-center">
+      <h2>Offerta del giorno</h2>
+      <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="collapse" data-bs-target="#offerContent">Mostra/Nascondi</button>
+    </div>
+
+    <div class="collapse show mt-3" id="offerContent">
+      <div class="row">
+        <div class="col-md-8">
+          <img src="https://picsum.photos/800/400?99
